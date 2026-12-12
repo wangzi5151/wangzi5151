@@ -1,14 +1,15 @@
 # Hi, I'm wangzi5151 👋
 
-
 I build **local-first, zero-dependency, fully offline** tools — mostly Android and
 local-LLM experiments, plus the occasional game and OS tinkering.
+
+🌐 [wangzi5151.github.io](https://wangzi5151.github.io/)
 
 ## Featured
 
 - **mesh** — Phone + old laptop + Raspberry Pi as a distributed AI mesh: split a
   DAG across devices, deliver artifacts as binary deltas, watch from a phone
-  browser. Python, zero dependencies, 584 tests.
+  browser. Python, zero dependencies, 613 tests. On PyPI: `pip install p2pmesh`.
 - **mcpscope** — Terminal debugger for MCP servers, like Postman for MCP.
   One static Go binary, works over SSH.
 - **nethole-tester** — Catches "the network isn't down, it's just stuck" moments,
@@ -16,17 +17,18 @@ local-LLM experiments, plus the occasional game and OS tinkering.
 - **flash-llama** — Run GGUF models locally on Android (llama.cpp + JNI + NEON).
 - **zenfocus** — Flutter Pomodoro timer, offline, no ads, with APK. The most
   product-ready thing here.
-- **github-complete-guide** — A complete GitHub guide — the most-starred and
-  most-forked repo here (2 stars, 3 forks).
+- **github-complete-guide** — A complete GitHub guide in Chinese and English:
+  111 tutorials, 39 hands-on exercises. The most-starred and most-forked repo
+  here (4 stars, 5 forks).
 
 ## Also here
 
-- **Local AI & mesh:** tiny-ai, ai-writing-studio, linux-file-bridge
-- **Android tools:** geekbox, luanyu-cipher, clipvault-local, jev-chat-wech
+- **Local AI & mesh:** linux-file-bridge
+- **Android tools:** keyroll, geekbox, luanyu-cipher, clipvault-local
 - **Networking:** tunmap, lumocast, autohostswitch
 - **Everyday utilities:** flashcard-master, sour-quotes, today-in-history
-- **Games & graphics:** scenic-drive, myminiword, ripple
+- **Games & graphics:** myminiword, ripple
 
 ## Numbers
 
-28 active public repos · 5 stars · 4 forks · 2 followers (as of 2026-11-21; 14 repos archived that day)
+28 active public repos · 12 stars · 7 forks · 2 followers (as of 2026-12-12)
