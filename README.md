@@ -28,7 +28,9 @@ local-LLM experiments, plus the occasional game and OS tinkering.
 - **Networking:** tunmap, lumocast, autohostswitch
 - **Everyday utilities:** flashcard-master, sour-quotes, today-in-history
 - **Games & graphics:** myminiword, ripple
+- **Systems & experiments:** iDroid-Lite (experimental — modern iOS on
+  lower-end Android phones, a fork of tiann/iDroid), wanglinux
 
 ## Numbers
 
-28 active public repos · 12 stars · 7 forks · 2 followers (as of 2026-12-12)
+29 active public repos · 12 stars · 7 forks · 2 followers (as of 2026-12-18)
