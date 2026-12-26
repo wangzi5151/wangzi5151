@@ -19,7 +19,7 @@ local-LLM experiments, plus the occasional game and OS tinkering.
   product-ready thing here.
 - **github-complete-guide** — A complete GitHub guide in Chinese and English:
   111 tutorials, 39 hands-on exercises. The most-starred and most-forked repo
-  here (4 stars, 5 forks).
+  here (7 stars, 6 forks).
 
 ## Also here
 
@@ -28,9 +28,9 @@ local-LLM experiments, plus the occasional game and OS tinkering.
 - **Networking:** tunmap, lumocast, autohostswitch
 - **Everyday utilities:** flashcard-master, sour-quotes, today-in-history
 - **Games & graphics:** myminiword, ripple
-- **Systems & experiments:** iDroid-Lite (experimental — modern iOS on
+- **Systems & experiments:** iDroid-Lite (archived/paused — modern iOS on
   lower-end Android phones, a fork of tiann/iDroid), wanglinux
 
 ## Numbers
 
-29 active public repos · 12 stars · 7 forks · 2 followers (as of 2026-12-18)
+28 active public repos · 15 stars · 8 forks · 2 followers (as of 2026-12-26)
