@@ -19,7 +19,7 @@ local-LLM experiments, plus the occasional game and OS tinkering.
   product-ready thing here.
 - **github-complete-guide** — A complete GitHub guide in Chinese and English:
   111 tutorials, 39 hands-on exercises. The most-starred and most-forked repo
-  here (7 stars, 6 forks).
+  here (9 stars, 6 forks).
 
 ## Also here
 
@@ -33,4 +33,4 @@ local-LLM experiments, plus the occasional game and OS tinkering.
 
 ## Numbers
 
-28 active public repos · 15 stars · 8 forks · 2 followers (as of 2026-12-26)
+28 active public repos · 17 stars · 8 forks · 2 followers (as of 2027-01-01)
